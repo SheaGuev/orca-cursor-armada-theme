@@ -1,0 +1,32 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "id": "cursor-armada-theme",
+  "publisher": "sheaguev",
+  "name": "Cursor Armada",
+  "version": "0.1.0",
+  "execution": "data",
+  "description": "The Armada theme's UI with Cursor Dark's syntax, editor and diff colors.",
+  "license": "MIT",
+  "repository": "https://github.com/SheaGuev/orca-cursor-armada-theme",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "cursor-armada",
+        "title": "Cursor Armada",
+        "path": "themes/cursor-armada.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "cursor-armada",
+        "title": "Cursor Armada",
+        "path": "terminal/cursor-armada.json"
+      }
+    ]
+  },
+  "capabilities": []
+}
